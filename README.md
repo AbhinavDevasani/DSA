@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/AbhinavDevasani/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/AbhinavDevasani/DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AbhinavDevasani/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/AbhinavDevasani/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AbhinavDevasani/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AbhinavDevasani/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AbhinavDevasani/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AbhinavDevasani/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AbhinavDevasani/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/AbhinavDevasani/DSA/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AbhinavDevasani/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Primality Test
 |  |
 | ------- |
