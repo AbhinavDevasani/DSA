@@ -1,31 +1,24 @@
 class Solution {
 public:
     int calPoints(vector<string>& operations) {
-        stack<int> st;
+        vector<int> st;
         for(string s : operations){
             if(s=="+"){
-                int a=st.top();
-                st.pop();
-                int b=st.top();
-                st.pop();
-                st.push(b);
-                st.push(a);
-                st.push(a+b);
+                st.push_back(st[st.size()-2]+st[st.size()-1]);
             }
             else if(s=="D"){
-                st.push(st.top()*2);
+                st.push_back(st[st.size()-1]*2);
             }
             else if(s=="C"){
-                st.pop();
+                st.pop_back();
             }
             else{
-                st.push(stoi(s));
+                st.push_back(stoi(s));
             }
         }
         int ans=0;
-        while(!st.empty()){
-            ans+=st.top();
-            st.pop();
+        for(int i : st){
+            ans+=i;
         }
         return ans;
     }
