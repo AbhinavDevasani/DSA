@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/AbhinavDevasani/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AbhinavDevasani/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/AbhinavDevasani/DSA/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/AbhinavDevasani/DSA/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/AbhinavDevasani/DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/AbhinavDevasani/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/AbhinavDevasani/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AbhinavDevasani/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/AbhinavDevasani/DSA/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/AbhinavDevasani/DSA/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AbhinavDevasani/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/AbhinavDevasani/DSA/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AbhinavDevasani/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/AbhinavDevasani/DSA/tree/master/3360-stone-removal-game) |
