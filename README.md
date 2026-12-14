@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AbhinavDevasani/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhinavDevasani/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhinavDevasani/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AbhinavDevasani/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AbhinavDevasani/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AbhinavDevasani/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/AbhinavDevasani/DSA/tree/master/0141-linked-list-cycle) |
+| [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/AbhinavDevasani/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AbhinavDevasani/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhinavDevasani/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Queue
 |  |
 | ------- |
@@ -217,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/AbhinavDevasani/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/AbhinavDevasani/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0649-dota2-senate](https://github.com/AbhinavDevasani/DSA/tree/master/0649-dota2-senate) |
+| [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AbhinavDevasani/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AbhinavDevasani/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 ## Bracket Sequences
@@ -245,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhinavDevasani/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Enumeration
 |  |
 | ------- |
@@ -253,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AbhinavDevasani/DSA/tree/master/0048-rotate-image) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
