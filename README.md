@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AbhinavDevasani/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/AbhinavDevasani/DSA/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/AbhinavDevasani/DSA/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/AbhinavDevasani/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AbhinavDevasani/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AbhinavDevasani/DSA/tree/master/0088-merge-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AbhinavDevasani/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AbhinavDevasani/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/AbhinavDevasani/DSA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/AbhinavDevasani/DSA/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/AbhinavDevasani/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/AbhinavDevasani/DSA/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/AbhinavDevasani/DSA/tree/master/0217-contains-duplicate) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AbhinavDevasani/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AbhinavDevasani/DSA/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/AbhinavDevasani/DSA/tree/master/0073-set-matrix-zeroes) |
 ## Doubly-Linked List
 |  |
 | ------- |
