@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/AbhinavDevasani/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/AbhinavDevasani/DSA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/AbhinavDevasani/DSA/tree/master/0682-baseball-game) |
+| [0724-find-pivot-index](https://github.com/AbhinavDevasani/DSA/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/AbhinavDevasani/DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/AbhinavDevasani/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/AbhinavDevasani/DSA/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/AbhinavDevasani/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/AbhinavDevasani/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhinavDevasani/DSA/tree/master/1352-product-of-the-last-k-numbers) |
