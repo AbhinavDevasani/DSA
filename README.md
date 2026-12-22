@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/AbhinavDevasani/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/AbhinavDevasani/DSA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/AbhinavDevasani/DSA/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/AbhinavDevasani/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/AbhinavDevasani/DSA/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/AbhinavDevasani/DSA/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/AbhinavDevasani/DSA/tree/master/0904-fruit-into-baskets) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AbhinavDevasani/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AbhinavDevasani/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/AbhinavDevasani/DSA/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/AbhinavDevasani/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AbhinavDevasani/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhinavDevasani/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
