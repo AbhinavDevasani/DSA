@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AbhinavDevasani/DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/AbhinavDevasani/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/AbhinavDevasani/DSA/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/AbhinavDevasani/DSA/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/AbhinavDevasani/DSA/tree/master/0507-perfect-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/AbhinavDevasani/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/AbhinavDevasani/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -282,4 +283,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/AbhinavDevasani/DSA/tree/master/1670-design-front-middle-back-queue) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AbhinavDevasani/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
